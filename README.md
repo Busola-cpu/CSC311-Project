@@ -3,7 +3,7 @@
 **Matric No:** 24AG034833
 **Program:** Fintech
 
-**Live demo:** PASTE-YOUR-STREAMLIT-LINK-HERE
+**Live demo:** https://csc311-project-nivhkqfrccnycknysc9hjm.streamlit.app/
 
 ## Projects
 1. **Image Emotion Detection:** pre-trained DeepFace model, photo upload or camera.
