@@ -3,7 +3,7 @@
 **Matric No:** 24AG034833  
 **Program:** Fintech
 
-**Live demo:** PASTE-LINK-HERE
+**Live demo:** https://csc311-project-odiegpeaunucgfmj9ckwvc.streamlit.app/
 
 ## What it does
 Detects spam in emails, text messages and screenshots.
