@@ -3,7 +3,7 @@
 **Matric No:** 24AG034833  
 **Program:** Fintech
 
-**Live demo:** PASTE-LINK-HERE
+**Live demo:** https://csc311-project-944t88hfouhlwk2dvx9nng.streamlit.app/
 
 ## What it does
 Cleans up AI-written text while keeping its meaning.
