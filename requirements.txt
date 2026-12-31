@@ -2,7 +2,7 @@ streamlit
 deepface
 tf-keras
 opencv-python-headless
-numpy
+numpy<2.6
 pillow
 pandas
 scikit-learn
