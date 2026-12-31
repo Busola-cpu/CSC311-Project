@@ -3,7 +3,7 @@
 **Matric No:** 24AG034833  
 **Program:** Fintech
 
-**Live demo:** PASTE-LINK-HERE
+**Live demo:** https://csc311-project-nkthxdakp8phyau6wjactf.streamlit.app/
 
 ## What it does
 Reads the emotion on a face from an uploaded or camera photo.
