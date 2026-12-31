@@ -3,7 +3,7 @@
 **Matric No:** 24AG034833  
 **Program:** Fintech
 
-**Live demo:** PASTE-LINK-HERE
+**Live demo:** https://csc311-project-7oxzoewv4nhxqjd67zrcby.streamlit.app/
 
 ## What it does
 A chatbot that remembers recent messages.
